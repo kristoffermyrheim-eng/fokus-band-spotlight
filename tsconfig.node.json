@@ -6,7 +6,7 @@
     "skipLibCheck": true,
 
     /* Node / config files */
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "isolatedModules": true,
     "moduleDetection": "force",
