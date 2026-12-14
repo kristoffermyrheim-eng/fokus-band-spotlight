@@ -1,6 +1,5 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import ConcertPoster from "@/components/ConcertPoster";
 import About from "@/components/About";
 import Media from "@/components/Media";
 import Events from "@/components/Events";
@@ -13,7 +12,6 @@ const Index = () => (
     <Navbar />
     <main>
       <Hero />
-      <ConcertPoster />
       <About />
       <Media />
       <Events />
