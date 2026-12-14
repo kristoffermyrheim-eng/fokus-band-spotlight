@@ -2,6 +2,7 @@ import kristofferImg from "../assets/Kristoffer Myrheim.jpg";
 import kulturhusetImg from "../assets/Fokus_Abbakonsert.jpg";
 import vikarGitarImg from "../assets/vikar-gitar.jpg";
 import gooseImg from "../assets/goose-fokus-stoperiet-plakat.jpg";
+import takkImg from "../assets/takk-forjulskonsert-publikum.jpg.asset.json";
 
 export interface NewsArticle {  id: string;
   title: string;
@@ -14,6 +15,31 @@ export interface NewsArticle {  id: string;
 }
 
 export const newsArticles: NewsArticle[] = [
+  {
+    id: "5",
+    title: "Takk for førjulskonserten!",
+    slug: "takk-for-forjulskonserten",
+    date: "14.12.2026",
+    excerpt:
+      "Lørdag 5. desember spilte vi førjulskonsert på Støperiet scene i Tønsberg sammen med mannskoret GOOSE. Takk til alle som kom!",
+    coverImageUrl: takkImg.url,
+    ogImageUrl: takkImg.url,
+    content: `
+      <p>For en kveld! Det var flott å se salen så full. Vi koste oss på scenen, og vi håper dere i salen gjorde det samme.</p>
+
+      <p>Vi har fått mye hyggelig respons etter konserten. Det setter vi stor pris på. Tusen takk!</p>
+
+      <p>En stor takk også til GOOSE. Det var morsomt å lage konsert sammen med et mannskor, og vi gjør det gjerne igjen.</p>
+
+      <p>Takk til Støperiet og alle som hjalp til med lyd, lys, vakter og i baren.</p>
+
+      <p>Etter nyttår starter vi opp igjen med nye prosjekter. Følg med her og på Facebook.</p>
+
+      <p>God jul og godt nytt år!</p>
+
+      <p><em>Hilsen Storbandet Fokus</em></p>
+    `,
+  },
   {
     id: "4",
     title: "Mannskor og storband går sammen om førjulskonsert på Støperiet",
