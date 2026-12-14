@@ -4,6 +4,12 @@ import vikarGitarImg from "../assets/vikar-gitar.jpg";
 import gooseImg from "../assets/goose-fokus-stoperiet-plakat.jpg";
 import takkImg from "../assets/takk-forjulskonsert-publikum.jpg.asset.json";
 
+// GitHub Pages does not serve Lovable's asset route; use its public asset host.
+const takkImageUrl = new URL(
+  takkImg.url,
+  "https://fokus-band-spotlight.lovable.app"
+).href;
+
 export interface NewsArticle {  id: string;
   title: string;
   slug: string;
@@ -22,8 +28,8 @@ export const newsArticles: NewsArticle[] = [
     date: "14.12.2026",
     excerpt:
       "Lørdag 5. desember spilte vi førjulskonsert på Støperiet scene i Tønsberg sammen med mannskoret GOOSE. Takk til alle som kom!",
-    coverImageUrl: takkImg.url,
-    ogImageUrl: takkImg.url,
+    coverImageUrl: takkImageUrl,
+    ogImageUrl: takkImageUrl,
     content: `
       <p>For en kveld! Det var flott å se salen så full. Vi koste oss på scenen, og vi håper dere i salen gjorde det samme.</p>
 
